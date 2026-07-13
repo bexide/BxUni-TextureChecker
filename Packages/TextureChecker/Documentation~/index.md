@@ -6,11 +6,16 @@
 
 ### Package Manager からのインストール
 
-* Package Manager → Scoped Registries に以下を登録
-  * URL: https://package.openupm.com
-  * Scope: jp.co.bexide
-* Package Manager → My Registries から以下を選択して Install
-  * BxUni Texture Checker 
+* Git URLからのインストール
+  * Install from git URL... 操作から以下のURLを記述してInstallボタンを押す
+    * URL: https://github.com/bexide/BxUni-TextureChecker.git?path=/Packages/TextureChecker
+
+* UPMからのインストール
+  * Package Manager → Scoped Registries に以下を登録
+    * URL: https://package.openupm.com
+    * Scope: jp.co.bexide
+  * Package Manager → My Registries から以下を選択して Install
+    * BxUni Texture Checker
 
 ## 使用方法
 
